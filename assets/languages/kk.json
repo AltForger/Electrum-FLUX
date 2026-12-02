@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Шығару жиыны кіріс жиынынан асып түседі.",
   "Invalid cosigner signature.": "Косингерлік қолтаңба жарамсыз.",
   "The device address does not match the exported key.": "Құрылғы мекенжайы экспортталған кілтке сәйкес келмейді.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "8 ондық таңбаға дейін кемінде 0.00000546 FLUX енгізіңіз."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "8 ондық таңбаға дейін кемінде 0.00000546 FLUX енгізіңіз.",
+  "New version: {version}": "Жаңа нұсқа: {version}",
+  "Frozen": "Мұздатылған"
 }

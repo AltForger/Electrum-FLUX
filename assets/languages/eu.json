@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Irteeraren guztizkoak sarrerako guztirakoa gainditzen du.",
   "Invalid cosigner signature.": "Kosinatzaileen sinadura baliogabea.",
   "The device address does not match the exported key.": "Gailuaren helbidea ez dator bat esportatutako gakoarekin.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sartu gutxienez 0.00000546 FLUX 8 hamartarrekin."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sartu gutxienez 0.00000546 FLUX 8 hamartarrekin.",
+  "New version: {version}": "Bertsio berria: {version}",
+  "Frozen": "Izoztuta"
 }

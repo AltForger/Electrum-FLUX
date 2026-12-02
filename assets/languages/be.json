@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Выхадны вынік перавышае ўваходны вынік.",
   "Invalid cosigner signature.": "Няправільны подпіс субігнатара.",
   "The device address does not match the exported key.": "Адрас прылады не супадае з экспартаваным ключом.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Увядзіце не менш за 0.00000546 FLUX з 8 знакамі пасля коскі."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Увядзіце не менш за 0.00000546 FLUX з 8 знакамі пасля коскі.",
+  "New version: {version}": "Новая версія: {version}",
+  "Frozen": "Замарожана"
 }

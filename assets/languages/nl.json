@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Het uitvoertotaal overschrijdt het invoertotaal.",
   "Invalid cosigner signature.": "Ongeldige handtekening van medeondertekenaar.",
   "The device address does not match the exported key.": "Het apparaatadres komt niet overeen met de geëxporteerde sleutel.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Voer minimaal 0.00000546 FLUX in met maximaal 8 decimalen."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Voer minimaal 0.00000546 FLUX in met maximaal 8 decimalen.",
+  "New version: {version}": "Nieuwe versie: {version}",
+  "Frozen": "Bevroren"
 }

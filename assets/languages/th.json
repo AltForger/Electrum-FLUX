@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "ผลรวมเอาท์พุตเกินกว่าผลรวมอินพุท",
   "Invalid cosigner signature.": "ลายเซ็น Cosigner ไม่ถูกต้อง",
   "The device address does not match the exported key.": "ที่อยู่อุปกรณ์ไม่ตรงกับคีย์ที่ส่งออก",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "กรอกอย่างน้อย 0.00000546 FLUX โดยมีทศนิยมไม่เกิน 8 ตำแหน่ง"
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "กรอกอย่างน้อย 0.00000546 FLUX โดยมีทศนิยมไม่เกิน 8 ตำแหน่ง",
+  "New version: {version}": "เวอร์ชันใหม่: {version}",
+  "Frozen": "ระงับการใช้"
 }

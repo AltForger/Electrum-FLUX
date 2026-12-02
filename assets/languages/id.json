@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Total keluaran melebihi total masukan.",
   "Invalid cosigner signature.": "Tanda tangan pemberi izin tidak sah.",
   "The device address does not match the exported key.": "Alamat perangkat tidak cocok dengan kunci yang diekspor.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Masukkan minimal 0.00000546 FLUX hingga 8 angka desimal."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Masukkan minimal 0.00000546 FLUX hingga 8 angka desimal.",
+  "New version: {version}": "Versi baru: {version}",
+  "Frozen": "Dibekukan"
 }

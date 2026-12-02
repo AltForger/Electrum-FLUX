@@ -246,5 +246,7 @@
   "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Введите сумму от 0,00000546 FLUX, до 8 знаков после запятой.",
   "Open multisig transaction…": "Открыть транзакцию для совместной подписи…",
   "The unconfirmed payment expired. You can prepare a new payment.": "Срок действия неподтверждённого платежа истёк. Можно создать новый платёж.",
-  "Invalid amount or fee": "Недопустимая сумма или комиссия."
+  "Invalid amount or fee": "Недопустимая сумма или комиссия.",
+  "New version: {version}": "Новая версия: {version}",
+  "Frozen": "Заморожено"
 }

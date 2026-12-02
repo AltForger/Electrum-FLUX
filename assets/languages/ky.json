@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Чыгарылган сумма киргизилгенден ашып кетти.",
   "Invalid cosigner signature.": "Жараксыз кол тамга.",
   "The device address does not match the exported key.": "Түзмөктүн дареги экспорттолгон ачкычка дал келбейт.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Кеминде 0.00000546 FLUX 8 ондук белгиге чейин киргизиңиз."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Кеминде 0.00000546 FLUX 8 ондук белгиге чейин киргизиңиз.",
+  "New version: {version}": "Жаңы версия: {version}",
+  "Frozen": "Тоңдурулган"
 }

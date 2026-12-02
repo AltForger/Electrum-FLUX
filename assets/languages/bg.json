@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Общата изходна сума надвишава общата входна стойност.",
   "Invalid cosigner signature.": "Невалиден подпис на съподписвача.",
   "The device address does not match the exported key.": "Адресът на устройството не съвпада с експортирания ключ.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Въведете поне 0.00000546 FLUX с до 8 знака след десетичната запетая."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Въведете поне 0.00000546 FLUX с до 8 знака след десетичната запетая.",
+  "New version: {version}": "Нова версия: {version}",
+  "Frozen": "Замразено"
 }

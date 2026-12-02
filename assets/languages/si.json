@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "නිමැවුම් එකතුව ආදාන එකතුව ඉක්මවයි.",
   "Invalid cosigner signature.": "වලංගු නොවන cosigner අත්සන.",
   "The device address does not match the exported key.": "උපාංග ලිපිනය අපනයනය කළ යතුරට නොගැලපේ.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "දශමස්ථාන 8ක් දක්වා අවම වශයෙන් 0.00000546 FLUX ඇතුළු කරන්න."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "දශමස්ථාන 8ක් දක්වා අවම වශයෙන් 0.00000546 FLUX ඇතුළු කරන්න.",
+  "New version: {version}": "නව අනුවාදය: {version}",
+  "Frozen": "අගුළු දමා ඇත"
 }

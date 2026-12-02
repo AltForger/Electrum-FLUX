@@ -55,6 +55,42 @@ class WalletTests(unittest.TestCase):
         self.assertEqual(len(transparent_parts(raw)[1]), 1)
         self.assertGreaterEqual(fee, len(raw))
 
+    def test_freeze_one_output_preserves_balance_and_rejects_stale_payment(self):
+        words = create_phrase()
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "wallet"
+            wallet = Wallet.create(path, words, "unit-test-only")
+            recipient = single_address(ec.PrivateKey(bytes([12])*32).get_public_key())
+            owned = Script(destination_script(wallet.address(0, 0)))
+            previous = Transaction(vin=[TransactionInput(bytes([4])*32, 0)], vout=[
+                TransactionOutput(100000, owned), TransactionOutput(40000, owned)])
+            raw = previous.serialize()
+            parent = txid(raw)
+            large, small = [Coin(parent, n, out.value, 0, 0) for n, out in enumerate(previous.vout)]
+            snapshot = Snapshot(140000, 0, [large, small], [1, 0], 3150000)
+            wallet.set_coin_frozen(large.outpoint, True)
+            wallet = Wallet.open(path, "unit-test-only")
+            self.assertEqual(wallet.spendable_coins(snapshot), [small])
+            self.assertEqual(snapshot.confirmed, 140000)
+            with patch("mainnet_electrum.raw_transaction", return_value=raw.hex()):
+                with self.assertRaises(ValueError):
+                    prepare(wallet, snapshot, recipient, 50000)
+                plan = prepare(wallet, snapshot, recipient, 20000)
+                inputs = transparent_parts(bytes.fromhex(plan["hex"]))[0]
+                self.assertEqual([(i.txid.hex(), i.vout) for i in inputs], [(parent, 1)])
+                wallet.document["pending"] = plan
+                with self.assertRaises(ValueError):
+                    wallet.set_coin_frozen(small.outpoint, True)
+                del wallet.document["pending"]
+                wallet.set_coin_frozen(small.outpoint, True)
+                with self.assertRaises(ValueError):
+                    wallet.check_signed_payment(plan)
+                with self.assertRaises(ValueError):
+                    prepare(wallet, snapshot, recipient, 20000)
+                wallet.set_coin_frozen(large.outpoint, False)
+                reopened = Wallet.open(path, "unit-test-only")
+                self.assertEqual(reopened.spendable_coins(snapshot), [large])
+
     def test_import_and_watch(self):
         key = ec.PrivateKey(bytes([23])*32)
         wif = base58.encode_check(b"\x80"+key.secret+b"\x01")
@@ -84,6 +120,11 @@ class WalletTests(unittest.TestCase):
         wallets = [self.wallet(**d,kind="multisig",threshold=2,cosigners=[pubs[1-i]]) for i,d in enumerate(docs)]
         self.assertEqual(wallets[0].address(0,0),wallets[1].address(0,0))
         plan = self.transfer(wallets[0])["proposal"]
+        ref = f"{plan['inputs'][0]['txid']}:{plan['inputs'][0]['n']}"
+        wallets[0].document["frozen_outputs"] = [ref]
+        with self.assertRaises(ValueError):
+            sign(wallets[0], plan)
+        del wallets[0].document["frozen_outputs"]
         signed = sign(wallets[0],plan)["proposal"]
         final = sign(wallets[1],signed)
         self.assertEqual(final["txid"],txid(bytes.fromhex(final["hex"])))

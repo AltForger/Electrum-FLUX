@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Ang kabuuang output ay lumampas sa kabuuang input.",
   "Invalid cosigner signature.": "Di-wastong pirma ng cosigner.",
   "The device address does not match the exported key.": "Hindi tumutugma ang address ng device sa na-export na key.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Maglagay ng hindi bababa sa 0.00000546 FLUX na may hanggang 8 decimal na lugar."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Maglagay ng hindi bababa sa 0.00000546 FLUX na may hanggang 8 decimal na lugar.",
+  "New version: {version}": "Bagong bersyon: {version}",
+  "Frozen": "Naka-freeze"
 }

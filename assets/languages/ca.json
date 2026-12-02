@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "El total de sortida supera el total d'entrada.",
   "Invalid cosigner signature.": "Signatura del cosignador no vàlida.",
   "The device address does not match the exported key.": "L'adreça del dispositiu no coincideix amb la clau exportada.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Introduïu com a mínim 0.00000546 FLUX amb un màxim de 8 decimals."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Introduïu com a mínim 0.00000546 FLUX amb un màxim de 8 decimals.",
+  "New version: {version}": "Versió nova: {version}",
+  "Frozen": "Congelada"
 }

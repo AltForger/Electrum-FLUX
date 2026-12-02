@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Το σύνολο εξόδου υπερβαίνει το σύνολο εισόδου.",
   "Invalid cosigner signature.": "Άκυρη υπογραφή συνυπογράφοντος.",
   "The device address does not match the exported key.": "Η διεύθυνση της συσκευής δεν ταιριάζει με το εξαγόμενο κλειδί.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Εισαγάγετε τουλάχιστον 0.00000546 FLUX με έως και 8 δεκαδικά ψηφία."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Εισαγάγετε τουλάχιστον 0.00000546 FLUX με έως και 8 δεκαδικά ψηφία.",
+  "New version: {version}": "Νέα έκδοση: {version}",
+  "Frozen": "Παγωμένο"
 }

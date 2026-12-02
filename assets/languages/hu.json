@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "A kimeneti végösszeg meghaladja a bemeneti összeget.",
   "Invalid cosigner signature.": "Érvénytelen társaláírás.",
   "The device address does not match the exported key.": "Az eszköz címe nem egyezik az exportált kulccsal.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Írja be legalább a 0.00000546 FLUX értéket legfeljebb 8 tizedesjegy pontossággal."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Írja be legalább a 0.00000546 FLUX értéket legfeljebb 8 tizedesjegy pontossággal.",
+  "New version: {version}": "Új verzió: {version}",
+  "Frozen": "Befagyasztva"
 }

@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Celkový súčet výstupov prevyšuje súčet vstupov.",
   "Invalid cosigner signature.": "Neplatný podpis spolupodpisovateľa.",
   "The device address does not match the exported key.": "Adresa zariadenia sa nezhoduje s exportovaným kľúčom.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Zadajte aspoň 0.00000546 FLUX s maximálne 8 desatinnými miestami."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Zadajte aspoň 0.00000546 FLUX s maximálne 8 desatinnými miestami.",
+  "New version: {version}": "Nová verzia: {version}",
+  "Frozen": "Zmrazené"
 }

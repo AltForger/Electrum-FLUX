@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Jumlah keluaran melebihi jumlah input.",
   "Invalid cosigner signature.": "Tandatangan kosigner tidak sah.",
   "The device address does not match the exported key.": "Alamat peranti tidak sepadan dengan kunci yang dieksport.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Masukkan sekurang-kurangnya 0.00000546 FLUX dengan sehingga 8 tempat perpuluhan."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Masukkan sekurang-kurangnya 0.00000546 FLUX dengan sehingga 8 tempat perpuluhan.",
+  "New version: {version}": "Versi baharu: {version}",
+  "Frozen": "Dibekukan"
 }

@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Totalul de ieșire depășește totalul de intrare.",
   "Invalid cosigner signature.": "Semnătura cosemnatar nevalidă.",
   "The device address does not match the exported key.": "Adresa dispozitivului nu se potrivește cu cheia exportată.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Introduceți cel puțin 0.00000546 FLUX cu până la 8 zecimale."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Introduceți cel puțin 0.00000546 FLUX cu până la 8 zecimale.",
+  "New version: {version}": "Versiune nouă: {version}",
+  "Frozen": "Înghețată"
 }

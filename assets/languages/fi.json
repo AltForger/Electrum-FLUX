@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Ulostulon kokonaismäärä ylittää tulon kokonaismäärän.",
   "Invalid cosigner signature.": "Virheellinen allekirjoittajan allekirjoitus.",
   "The device address does not match the exported key.": "Laitteen osoite ei vastaa vietyä avainta.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Syötä vähintään 0.00000546 FLUX enintään 8 desimaalin tarkkuudella."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Syötä vähintään 0.00000546 FLUX enintään 8 desimaalin tarkkuudella.",
+  "New version: {version}": "Uusi versio: {version}",
+  "Frozen": "Jäädytetty"
 }

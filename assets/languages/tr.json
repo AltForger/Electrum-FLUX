@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Çıkış toplamı giriş toplamını aşıyor.",
   "Invalid cosigner signature.": "Geçersiz ortak imzalayan imzası.",
   "The device address does not match the exported key.": "Aygıt adresi dışa aktarılan anahtarla eşleşmiyor.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "En fazla 8 ondalık basamakla en az 0.00000546 FLUX girin."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "En fazla 8 ondalık basamakla en az 0.00000546 FLUX girin.",
+  "New version: {version}": "Yeni sürüm: {version}",
+  "Frozen": "Dondurulmuş"
 }

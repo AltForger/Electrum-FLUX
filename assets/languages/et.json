@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Väljundi kogusumma ületab sisendi kogusumma.",
   "Invalid cosigner signature.": "Kehtetu kaasallkirja.",
   "The device address does not match the exported key.": "Seadme aadress ei ühti eksporditud võtmega.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sisestage vähemalt 0.00000546 FLUX kuni 8 komakohaga."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sisestage vähemalt 0.00000546 FLUX kuni 8 komakohaga.",
+  "New version: {version}": "Uus versioon: {version}",
+  "Frozen": "Külmutatud"
 }

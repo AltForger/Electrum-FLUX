@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Bendra išvesties suma viršija bendrą įvesties sumą.",
   "Invalid cosigner signature.": "Neteisingas bendraautorio parašas.",
   "The device address does not match the exported key.": "Įrenginio adresas nesutampa su eksportuotu raktu.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Įveskite bent 0.00000546 FLUX su iki 8 skaitmenų po kablelio."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Įveskite bent 0.00000546 FLUX su iki 8 skaitmenų po kablelio.",
+  "New version: {version}": "Nauja versija: {version}",
+  "Frozen": "Užšaldyta"
 }

@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "کل خروجی از کل ورودی بیشتر است.",
   "Invalid cosigner signature.": "امضای ارسال کننده نامعتبر.",
   "The device address does not match the exported key.": "آدرس دستگاه با کلید صادر شده مطابقت ندارد.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "حداقل 0.00000546 FLUX را با حداکثر 8 رقم اعشار وارد کنید."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "حداقل 0.00000546 FLUX را با حداکثر 8 رقم اعشار وارد کنید.",
+  "New version: {version}": "نسخهٔ جدید: {version}",
+  "Frozen": "مسدودشده"
 }

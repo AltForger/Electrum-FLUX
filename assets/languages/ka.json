@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "გამომავალი ჯამი აღემატება შეყვანის ჯამს.",
   "Invalid cosigner signature.": "არასწორი თანამომწერის ხელმოწერა.",
   "The device address does not match the exported key.": "მოწყობილობის მისამართი არ ემთხვევა ექსპორტირებულ გასაღებს.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "შეიყვანეთ მინიმუმ 0.00000546 FLUX 8-მდე ათობითი ნომრით."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "შეიყვანეთ მინიმუმ 0.00000546 FLUX 8-მდე ათობითი ნომრით.",
+  "New version: {version}": "ახალი ვერსია: {version}",
+  "Frozen": "გაყინული"
 }

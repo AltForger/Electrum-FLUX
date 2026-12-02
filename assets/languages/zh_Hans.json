@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "输出总计超过输入总计。",
   "Invalid cosigner signature.": "联署人签名无效。",
   "The device address does not match the exported key.": "设备地址与导出的密钥不匹配。",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "至少输入 0.00000546 FLUX ，最多 8 位小数。"
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "至少输入 0.00000546 FLUX ，最多 8 位小数。",
+  "New version: {version}": "新版本：{version}",
+  "Frozen": "已冻结"
 }

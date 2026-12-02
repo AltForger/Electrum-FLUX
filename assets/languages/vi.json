@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Tổng đầu ra vượt quá tổng đầu vào.",
   "Invalid cosigner signature.": "Chữ ký cosigner không hợp lệ.",
   "The device address does not match the exported key.": "Địa chỉ thiết bị không khớp với khóa đã xuất.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Nhập ít nhất 0.00000546 FLUX với tối đa 8 chữ số thập phân."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Nhập ít nhất 0.00000546 FLUX với tối đa 8 chữ số thập phân.",
+  "New version: {version}": "Phiên bản mới: {version}",
+  "Frozen": "Đã đóng băng"
 }

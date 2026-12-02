@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "出力合計が入力合計を超えています。",
   "Invalid cosigner signature.": "連帯署名者の署名が無効です。",
   "The device address does not match the exported key.": "デバイス アドレスがエクスポートされたキーと一致しません。",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "0.00000546 FLUX 以上を小数点以下 8 桁まで入力してください。"
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "0.00000546 FLUX 以上を小数点以下 8 桁まで入力してください。",
+  "New version: {version}": "新しいバージョン：{version}",
+  "Frozen": "凍結"
 }

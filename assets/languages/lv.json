@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Izejas kopējais apjoms pārsniedz ievades kopējo.",
   "Invalid cosigner signature.": "Nederīgs līdzparakstītāja paraksts.",
   "The device address does not match the exported key.": "Ierīces adrese neatbilst eksportētajai atslēgai.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Ievadiet vismaz 0.00000546 FLUX ar līdz 8 cipariem aiz komata."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Ievadiet vismaz 0.00000546 FLUX ar līdz 8 cipariem aiz komata.",
+  "New version: {version}": "Jauna versija: {version}",
+  "Frozen": "Iesaldēts"
 }

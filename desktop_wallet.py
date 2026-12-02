@@ -110,8 +110,50 @@ class Wallet:
     def save(self):
         self.storage.write(json.dumps(self.document))
 
+    def frozen_outpoints(self):
+        return set(self.document.get("frozen_outputs", []))
+
+    def spendable_coins(self, snapshot):
+        frozen = self.frozen_outpoints()
+        return [coin for coin in snapshot.utxos if coin.outpoint not in frozen]
+
+    def check_unfrozen_refs(self, refs):
+        frozen = self.frozen_outpoints()
+        for ref in refs:
+            if ref in frozen:
+                raise ValueError(tr("Frozen") + ": " + ref)
+
+    def check_unfrozen_inputs(self, inputs):
+        self.check_unfrozen_refs(f"{txin.txid.hex()}:{txin.vout}" for txin in inputs)
+
+    def check_signed_payment(self, payment):
+        if self.document.get("frozen_outputs"):
+            self.check_unfrozen_inputs(payment_inputs(payment))
+
+    def set_coin_frozen(self, ref, freeze):
+        frozen = self.frozen_outpoints()
+        if (ref in frozen) == freeze:
+            return
+        if freeze:
+            pending = self.document.get("pending")
+            if pending:
+                from flux_transaction import transparent_parts
+                if ref in {f"{i.txid.hex()}:{i.vout}" for i in transparent_parts(bytes.fromhex(pending["hex"]))[0]}:
+                    raise ValueError(tr("Complete the previous payment first."))
+            frozen.add(ref)
+        else:
+            frozen.remove(ref)
+        updated = sorted(frozen)
+        self.storage.write(json.dumps({**self.document, "frozen_outputs": updated}))
+        self.document["frozen_outputs"] = updated
+
     def address(self, branch, index):
         return self.keys.address(branch, index)
+
+
+def payment_inputs(payment):
+    from flux_transaction import transparent_parts
+    return transparent_parts(bytes.fromhex(payment["hex"]))[0]
 
 
 @dataclass(frozen=True)
@@ -121,6 +163,10 @@ class Coin:
     value: int
     branch: int
     child: int
+
+    @property
+    def outpoint(self):
+        return f"{self.txid}:{self.index}"
 
 
 @dataclass
@@ -152,7 +198,7 @@ def prepare(wallet, snapshot, destination, amount, fee_rate=1000, *, run=None):
     total = 0
     size = wallet.keys.input_bytes()
     change = 0
-    for coin in sorted(snapshot.utxos, key=lambda c: c.value, reverse=True):
+    for coin in sorted(wallet.spendable_coins(snapshot), key=lambda c: c.value, reverse=True):
         selected.append(coin)
         total += coin.value
         fee = estimated_fee(len(selected), fee_rate, size)

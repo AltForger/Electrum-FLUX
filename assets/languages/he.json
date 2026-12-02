@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "סך הפלט עולה על סך הקלט.",
   "Invalid cosigner signature.": "חתימת שותף לא חוקית.",
   "The device address does not match the exported key.": "כתובת המכשיר אינה תואמת למפתח המיוצא.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "הזן לפחות 0.00000546 FLUX עם עד 8 מקומות עשרוניים."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "הזן לפחות 0.00000546 FLUX עם עד 8 מקומות עשרוניים.",
+  "New version: {version}": "גרסה חדשה: {version}",
+  "Frozen": "מוקפא"
 }

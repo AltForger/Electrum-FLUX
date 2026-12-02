@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Framleiðsluheild fer yfir inntaksheild.",
   "Invalid cosigner signature.": "Ógild undirskrift samritara.",
   "The device address does not match the exported key.": "Heimilisfang tækisins passar ekki við útflutta lykilinn.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sláðu inn að minnsta kosti 0.00000546 FLUX með allt að 8 aukastöfum."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Sláðu inn að minnsta kosti 0.00000546 FLUX með allt að 8 aukastöfum.",
+  "New version: {version}": "Ný útgáfa: {version}",
+  "Frozen": "Fryst"
 }

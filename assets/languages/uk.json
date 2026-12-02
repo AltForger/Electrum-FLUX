@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Вихідна сума перевищує вхідну суму.",
   "Invalid cosigner signature.": "Недійсний підпис співпідписувача.",
   "The device address does not match the exported key.": "Адреса пристрою не збігається з експортованим ключем.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Введіть принаймні 0.00000546 FLUX до 8 знаків після коми."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Введіть принаймні 0.00000546 FLUX до 8 знаків після коми.",
+  "New version: {version}": "Нова версія: {version}",
+  "Frozen": "Заморожено"
 }

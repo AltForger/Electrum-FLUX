@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "إجمالي الإخراج يتجاوز إجمالي المدخلات.",
   "Invalid cosigner signature.": "توقيع cosigner غير صالح.",
   "The device address does not match the exported key.": "عنوان الجهاز لا يتطابق مع المفتاح المصدر.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "أدخل 0.00000546 FLUX على الأقل بما يصل إلى 8 منازل عشرية."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "أدخل 0.00000546 FLUX على الأقل بما يصل إلى 8 منازل عشرية.",
+  "New version: {version}": "إصدار جديد: {version}",
+  "Frozen": "مجمّد"
 }

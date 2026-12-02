@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Արդյունքների ընդհանուր թիվը գերազանցում է մուտքային ընդհանուրը:",
   "Invalid cosigner signature.": "Անվավեր ստորագրող ստորագրություն.",
   "The device address does not match the exported key.": "Սարքի հասցեն չի համապատասխանում արտահանված բանալիին:",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Մուտքագրեք առնվազն 0.00000546 FLUX մինչև 8 տասնորդական թվանշաններով:"
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Մուտքագրեք առնվազն 0.00000546 FLUX մինչև 8 տասնորդական թվանշաններով:",
+  "New version: {version}": "Նոր տարբերակ: {version}",
+  "Frozen": "Սառեցված"
 }

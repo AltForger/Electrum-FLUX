@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "மொத்த வெளியீடு உள்ளீடு தொகையை மீறுகிறது.",
   "Invalid cosigner signature.": "தவறான cosigner கையொப்பம்.",
   "The device address does not match the exported key.": "சாதன முகவரி ஏற்றுமதி செய்யப்பட்ட விசையுடன் பொருந்தவில்லை.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "8 தசம இடங்கள் வரை குறைந்தபட்சம் 0.00000546 FLUX ஐ உள்ளிடவும்."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "8 தசம இடங்கள் வரை குறைந்தபட்சம் 0.00000546 FLUX ஐ உள்ளிடவும்.",
+  "New version: {version}": "புதிய பதிப்பு: {version}",
+  "Frozen": "முடக்கப்பட்டது"
 }

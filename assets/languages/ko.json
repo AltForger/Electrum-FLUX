@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "출력 총계가 입력 총계를 초과합니다.",
   "Invalid cosigner signature.": "공동 서명자 서명이 잘못되었습니다.",
   "The device address does not match the exported key.": "장치 주소가 내보낸 키와 일치하지 않습니다.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "소수점 이하 8자리까지 최소 0.00000546 FLUX 를 입력하세요."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "소수점 이하 8자리까지 최소 0.00000546 FLUX 를 입력하세요.",
+  "New version: {version}": "새 버전: {version}",
+  "Frozen": "동결"
 }

@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Izlazni ukupni iznos premašuje ulazni ukupni iznos.",
   "Invalid cosigner signature.": "Nevažeći potpis supotpisnika.",
   "The device address does not match the exported key.": "Adresa uređaja ne odgovara izvezenom ključu.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Unesite najmanje 0.00000546 FLUX s najviše 8 decimalnih mjesta."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Unesite najmanje 0.00000546 FLUX s najviše 8 decimalnih mjesta.",
+  "New version: {version}": "Nova verzija: {version}",
+  "Frozen": "Zamrznuto"
 }

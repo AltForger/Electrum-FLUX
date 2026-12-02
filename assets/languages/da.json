@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "Outputtotalen overstiger inputtotalen.",
   "Invalid cosigner signature.": "Ugyldig cosigner-signatur.",
   "The device address does not match the exported key.": "Enhedsadressen stemmer ikke overens med den eksporterede nøgle.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Indtast mindst 0.00000546 FLUX med op til 8 decimaler."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Indtast mindst 0.00000546 FLUX med op til 8 decimaler.",
+  "New version: {version}": "Ny version: {version}",
+  "Frozen": "Frosset"
 }

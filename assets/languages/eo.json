@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "La eligo totalo superas la enigsumon.",
   "Invalid cosigner signature.": "Nevalida kunfirmanto subskribo.",
   "The device address does not match the exported key.": "La aparato-adreso ne kongruas kun la eksportita ŝlosilo.",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Enigu almenaŭ 0.00000546 FLUX kun ĝis 8 decimalaj lokoj."
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "Enigu almenaŭ 0.00000546 FLUX kun ĝis 8 decimalaj lokoj.",
+  "New version: {version}": "Nova versio: {version}",
+  "Frozen": "Frostigita"
 }

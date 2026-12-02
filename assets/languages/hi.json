@@ -243,5 +243,7 @@
   "The output total exceeds the input total.": "आउटपुट कुल इनपुट कुल से अधिक है।",
   "Invalid cosigner signature.": "अमान्य सहहस्ताक्षरकर्ता हस्ताक्षर।",
   "The device address does not match the exported key.": "डिवाइस का पता निर्यात की गई कुंजी से मेल नहीं खाता।",
-  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "कम से कम 0.00000546 FLUX 8 दशमलव स्थानों तक दर्ज करें।"
+  "Enter at least 0.00000546 FLUX with up to 8 decimal places.": "कम से कम 0.00000546 FLUX 8 दशमलव स्थानों तक दर्ज करें।",
+  "New version: {version}": "नया संस्करण: {version}",
+  "Frozen": "फ़्रीज़ किया गया"
 }

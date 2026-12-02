@@ -84,6 +84,7 @@ def checked_inputs(wallet, p):
 
 
 def inspect(wallet, p):
+    wallet.check_unfrozen_refs(f"{item['txid']}:{item['n']}" for item in p["inputs"])
     total = sum(value for _, value, _, _ in checked_inputs(wallet, p))
     outputs = []
     for item in p["outputs"]:
